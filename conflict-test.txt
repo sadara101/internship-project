@@ -1,0 +1,2 @@
+Version from feature B
+Version from feature A
